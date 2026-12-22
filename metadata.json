@@ -1,0 +1,6 @@
+{
+  "name": "EmoteRelay — OBS оверлей чата Twitch с кешем смайликов",
+  "description": "Оверлей чата Twitch для OBS с Node.js прокси-кешем смайликов 7TV, BTTV и FFZ, мгновенным отслеживанием изменений смайлов и конструктором пресетов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,17 @@
+services:
+  emoterelay:
+    build: .
+    container_name: emoterelay
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      CACHE_MAX_BYTES: "2147483648" # 2 ГБ
+    volumes:
+      - ./data:/app/data
+    networks:
+      - tunnel_net # укажите имя сети вашего существующего cloudflared
+
+networks:
+  tunnel_net:
+    external: true
